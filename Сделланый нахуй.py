@@ -4,8 +4,8 @@ import telebot
 from telebot.apihelper import send_message
 from telegram.ext import Updater
 
-botTimeWeb = telebot.TeleBot('8403803540:AAGtZ4XOTSec3O5aMYJqqNQprUU-SE9cU68')
-ADMIN_ID = 8493182197
+botTimeWeb = telebot.TeleBot('')
+ADMIN_ID = 
 user_id = ()
 text=()
 
@@ -73,6 +73,7 @@ def process_question(message):
         botTimeWeb.send_message(message.chat.id, "Ваш вопрос отправлен. Ожидайте ответа.")
     except Exception as e:
         botTimeWeb.send_message(message.chat.id, "Произошла ошибка при отправке вопроса.")
+
 
 
 botTimeWeb.infinity_polling()
